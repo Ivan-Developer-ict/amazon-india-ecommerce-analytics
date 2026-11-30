@@ -1,0 +1,21 @@
+# Temporales de Excel / Office
+~$*.xlsx
+~$*.xlsm
+*.tmp
+
+# Credenciales y entorno local
+.env
+.env.local
+
+# IDEs y Sistema Operativo
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Archivos de datos muy pesados (superan el límite de 100 MB de GitHub)
+data/raw/*.csv
+# *.duckdb
+
+# Guía interna de flujo de estudio
+WORKFLOW_CHECKLIST.md
