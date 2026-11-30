@@ -1,11 +1,13 @@
 # Análisis de Ingresos, Concentración Comercial y Fugas por Devoluciones — Amazon India E-Commerce (1M Órdenes)
 
+🌐 **Idioma / Language:** Español (`README.md`) | [English](README.en.md)
+
 ![Dashboard Ejecutivo — Amazon India E-Commerce](assets/dashboard_preview.png)
 
 ## Resumen Ejecutivo (TL;DR)
 
 - **Alcance:** Auditoría, modelado en **PostgreSQL (SQL)** y dashboard ejecutivo interactivo en **Microsoft Excel** sobre **1,000,000 de transacciones** de e-commerce en India (`2024-03-31` a `2026-03-31`, **603,815 clientes únicos**).
-- ** Magnitud económica (global):** **₹9,938.88 M** en ingresos brutos (~USD \$118 M) y **₹8,815.02 M** en ingresos netos tras descontar **115,990 órdenes devueltas (`11.60 %`)**, equivalentes a una fuga de **₹1,123.86 M** (~USD \$13.4 M).
+- **Magnitud económica (global):** **₹9,938.88 M** en ingresos brutos (~USD \$118 M) y **₹8,815.02 M** en ingresos netos tras descontar **115,990 órdenes devueltas (`11.60 %`)**, equivalentes a una fuga de **₹1,123.86 M** (~USD \$13.4 M).
 - **3 decisiones clave respaldadas por datos:**
   1. **Foco logístico en el sur de India:** *Hyderabad (`12.23 %`)*, *Chennai (`12.22 %`)* y *Bangalore (`12.20 %`)* superan en **+1.5 pp** la tasa de devolución de *Delhi (`10.60 %`)* y *Mumbai (`10.74 %`)* de forma transversal en **todas las categorías**, evidenciando una fricción operativa/logística regional y no de producto.
   2. **Protección del núcleo Pareto (`81.59 %`):** *Electronics* (**₹6,579.05 M**, `66.19 %`) y *Home* (**₹1,529.98 M**, `15.39 %`) concentran más de cuatro quintas partes de la facturación con el mismo volumen unitario (~200k órdenes por categoría), impulsadas por el diferencial de ticket promedio (**₹32,889** vs. **₹1,647** en *Clothing*).
